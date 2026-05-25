@@ -1,0 +1,16 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Datos (Bloqueamos la subida de los archivos pesados)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Jupyter Notebooks e IDEs
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.DS_Store
