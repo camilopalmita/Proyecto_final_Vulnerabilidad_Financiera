@@ -1,5 +1,4 @@
 # Proyecto: Índice de Vulnerabilidad Financiera (IVF)
-
 Integrantes del equipo Diego Segón Mora y Camilo Palma Sánchez
 
 
